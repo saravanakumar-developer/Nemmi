@@ -1,0 +1,8 @@
+.our-team-1:hover h5,.our-team-1:hover h4
+{
+    color: white;
+}
+.our-team-1:hover .about-icons
+{
+    color: #F5BF23 !important;
+}
